@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Diogo Dos Reis De Paula">
+    <title>Web Pessoal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#inicio" class="logo">Diogo<span>.Designer</span></a>
+
+            <ul class="menu">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <p class="subtitle">OLÁ! SEJA BEM-VINDO AO MEU PORTFÓLIO</p>
+
+                <h1>Diogo Reis</h1>
+
+                <h2>Estudante de Desenvolvimento de Sistemas</h2>
+
+                <p>
+                    Eu me chamo Diogo Reis, eu adoro tecnologia.
+                    Sou estudante do SENAI, do curso de Desenvolvimento de Sistemas.
+                    Estou reunindo meus conhecimentos para trabalhar como
+                    designer de jogos ou programador Back-end.
+                </p>
+
+                <a href="#projetos" class="btn">Conheça meus projetos</a>
+            </div>
+
+            <div class="profile">
+                <div class="avatar">DR</div>
+                <p>Diogo Dos Reis De Paula</p>
+            </div>
+        </section>
+
+        <section id="sobre" class="section">
+            <h2>Sobre mim</h2>
+
+            <div class="about">
+                <p>
+                    Eu sou Diogo Reis e entrei no SENAI porque
+                    quero adquirir conhecimentos para me tornar
+                    um bom programador Back-end.
+                </p>
+
+                <p>
+                    Durante meus estudos no SENAI, estou aprendendo
+                    HTML, CSS e desenvolvimento de sites.
+                </p>
+
+                <p>
+                    Meu objetivo é construir minha carreira profissional,
+                    aprimorando meus conhecimentos e explorando
+                    novas tecnologias.
+                </p>
+            </div>
+        </section>
+
+        <section id="habilidades" class="section dark">
+            <h2>Habilidades técnicas</h2>
+
+            <div class="grid">
+
+                <article class="card">
+                    <h3>HTML5</h3>
+                    <p>Estruturação de páginas web utilizando tags e elementos semânticos.</p>
+                </article>
+
+                <article class="card">
+                    <h3>CSS3</h3>
+                    <p>Estilização de páginas, cores, fontes, margens e espaçamentos.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Lógica de programação</h3>
+                    <p>Fundamentos de algoritmos e resolução de problemas.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Flexbox</h3>
+                    <p>Alinhamento e distribuição de elementos nas páginas.</p>
+                </article>
+
+                <article class="card">
+                    <h3>CSS Grid</h3>
+                    <p>Organização de layouts utilizando linhas e colunas.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Responsividade</h3>
+                    <p>Adaptação de interfaces para computadores e celulares.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="formacao" class="section">
+            <h2>Formação acadêmica</h2>
+
+            <div class="education">
+                <span>FORMAÇÃO TÉCNICA</span>
+
+                <h3>Técnico em Desenvolvimento de Sistemas</h3>
+
+                <h4>SENAI</h4>
+
+                <p><strong>Período:</strong> [Preencher período]</p>
+
+                <p>
+                    Conhecimentos em lógica de programação,
+                    desenvolvimento web, estruturação HTML,
+                    estilização CSS e fundamentos de sistemas.
+                </p>
+            </div>
+        </section>
+
+        <section id="projetos" class="section dark">
+
+            <h2>Projetos e atividades</h2>
+
+            <p class="section-description">
+                Conheça alguns projetos e atividades desenvolvidos
+                durante minha formação em Desenvolvimento de Sistemas.
+            </p>
+
+            <div class="grid">
+
+                <article class="project">
+                    <div class="project-image">01</div>
+
+                    <h3>TempControl</h3>
+
+                    <p>
+                        Sistema de monitoramento de temperaturas de alimentos,
+                        desenvolvido para acompanhar empresas, equipamentos
+                        e registros de temperatura.
+                    </p>
+
+                    <span>Python · Flask · MySQL · HTML · CSS</span>
+                </article>
+
+                <article class="project">
+                    <div class="project-image">02</div>
+
+                    <h3>Sistema de Cadastro</h3>
+
+                    <p>
+                        Aplicação web desenvolvida como atividade acadêmica,
+                        com funcionalidades de cadastro e exclusão de alunos,
+                        utilizando comunicação entre página e servidor.
+                    </p>
+
+                    <span>Python · Flask · HTML · CSS · JavaScript</span>
+                </article>
+
+                <article class="project">
+                    <div class="project-image">03</div>
+
+                    <h3>Loja Virtual</h3>
+
+                    <p>
+                        Projeto acadêmico de integração entre uma interface web
+                        e um banco de dados, envolvendo produtos, clientes
+                        e gerenciamento de carrinho.
+                    </p>
+
+                    <span>Python · Flask · Supabase · JavaScript</span>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="contato" class="section contact">
+    <h2>Quer saber mais sobre mim ou não? É só me ligar!</h2>
+
+    <p>
+      Sempre estou curioso sobre mundo da tecnologia<br>
+      pode inovar outras pessoas.
+    </p>
+
+    <div class="contact-links">
+
+        <a
+            href="mailto:diogo.puala@edu.senai.br"
+            class="btn"
+        >
+            Meu E-mail
+        </a>
+
+        <a
+            href="https://github.com/diogopaula-debug"
+            class="btn"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            Meu GitHub
+        </a>
+
+    </div>
+</section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Diogo Dos Reis De Paula.</p>
+        <p>Desenvolvido com HTML5 e CSS3.</p>
+    </footer>
+
+</body>
+</html>
